@@ -1,1 +1,3 @@
-Welcome to the gosh wiki!
+# Gosh - GitOps Shell
+
+- [User Guide](https://github.com/ndriessen/gosh/wiki/User_Guide)
